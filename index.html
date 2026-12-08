@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصات التعلم الإلكتروني - نجاة السيد</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(180deg, #fff0f5, #ffe8d6, #e0f7fa);
+            color: #3a2b3d;
+            line-height: 1.9;
+            margin: 0;
+            padding: 12px;
+        }
+        .card {
+            background: #fffaf0;
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 6px 20px rgba(255, 105, 180, 0.25);
+            border: 3px solid #ffb6c1;
+            overflow: hidden;
+        }
+        h1 {
+            text-align: center;
+            color: #c2185b;
+            font-size: 24px;
+            line-height: 1.4;
+            background: #ffe0ec;
+            padding: 15px 10px;
+            border-radius: 15px;
+            margin: 0 0 15px 0;
+        }
+        h2 {
+            color: #7b1fa2;
+            background: #f3e5f5;
+            border-right: 6px solid #e040fb;
+            padding: 8px 12px;
+            border-radius: 10px;
+            font-size: 22px;
+        }
+        h3 { color: #ef6c00; font-size: 20px; }
+        p { font-size: 17px; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            text-align: center;
+            border-radius: 10px;
+            overflow: hidden;
+            font-size: 15px;
+        }
+        th { background-color: #ab47bc; color: white; padding: 10px 5px; }
+        td { padding: 10px 5px; border: 1px solid #f8bbd0; background: #fff3f8; }
+        img {
+            width: 100%;
+            max-width: 550px;
+            border-radius: 15px;
+            display: block;
+            margin: 15px auto;
+            border: 4px solid #ffcc80;
+        }
+        .center {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+        }
+        button {
+            width: 100%;
+            max-width: 320px;
+            border: none;
+            padding: 13px 10px;
+            border-radius: 25px;
+            font-size: 17px;
+            cursor: pointer;
+            color: white;
+            font-weight: bold;
+            white-space: normal;
+            line-height: 1.4;
+        }
+        button:nth-child(1) { background: #ec407a; }
+        button:nth-child(2) { background: #8e24aa; }
+        button:nth-child(3) { background: #ff7043; }
+        #welcomeMsg {
+            text-align: center;
+            font-weight: bold;
+            color: #c2185b;
+            font-size: 18px;
+            margin: 12px 0;
+            background: #fff0f5;
+            padding: 10px;
+            border-radius: 10px;
+            min-height: 25px;
+        }
+        .info {
+            background: #fff3f8;
+            padding: 12px 15px;
+            border-radius: 12px;
+            border: 1px dashed #ff8fab;
+            text-align: center;
+        }
+        hr { border: 2px dashed #ffb6c1; }
+        a { color: #7b1fa2; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <h1>منصات التعلم الإلكتروني 🌸<br>Electronic Learning Platforms</h1>
+
+    <div class="info">
+        <p><strong>اسم الطالبة:</strong> نجاة السيد محمد محمد</p>
+        <p><strong>الرقم الجامعي:</strong> 2503292</p>
+        <p><strong>المادة:</strong> تطبيقات الإنترنت والمنصات الإلكترونية - تحت إشراف د. مها زغلول</p>
+    </div>
+
+    <div class="center" style="margin-top:15px;">
+        <button onclick="sayHello()">اضغط للترحيب 👋</button>
+        <button onclick="changeColor()">تغيير لون الخلفية 🎨</button>
+        <button onclick="showHide()">إظهار / إخفاء الصورة 👁️</button>
+    </div>
+
+    <p id="welcomeMsg"></p>
+
+    <hr>
+
+    <h2>المقدمة</h2>
+    <p>يعتبر التطور التكنولوجي في مجال تطبيقات الويب المحرك الأساسي لتحول الركائز التعليمية. لقد أتاح مفهوم <strong>التعلم الإلكتروني (E-Learning)</strong> تجاوز الحدود الجغرافية والزمانية ونقل البيئة التعليمية إلى بيئات رقمية تفاعلية.</p>
+    <p>تبرز <b>منصات التعلم الإلكتروني</b> كأنظمة برمجية متكاملة توفر بيئة تعليمية افتراضية شمولية لتنظيم المناهج وتسهيل التواصل وإتاحة أدوات التقييم المستمر.</p>
+
+    <h2>عرض الموضوع</h2>
+    <h3>التطور التاريخي</h3>
+    <p><b>الجيل الأول:</b> موقع ثابت للقراءة فقط. <b>الجيل الثاني:</b> أنظمة LMS للواجبات والنقاش. <b>الجيل الثالث:</b> المنصات السحابية بالذكاء الاصطناعي.</p>
+
+    <h3>أهم المميزات</h3>
+    <div id="imageSection">
+        <img src="e-learning.png" alt="توضيح لمنصات Google Classroom و Moodle والفصل الافتراضي">
+    </div>
+    <p><strong>إدارة المحتوى:</strong> رفع فيديوهات و PDF. <strong>التقييم:</strong> بنوك أسئلة وتصحيح تلقائي. <strong>التفاعل:</strong> لوحات نقاش ورسائل تنبيهية.</p>
+
+    <h3>جدول المقارنة بين المنصات</h3>
+    <table>
+        <tr><th>وجه المقارنة</th><th>Google Classroom</th><th>Moodle</th><th>Blackboard</th></tr>
+        <tr><td>التكلفة</td><td>مجاني</td><td>مفتوح المصدر</td><td>مدفوع</td></tr>
+        <tr><td>سهولة الاستخدام</td><td>سهل جداً</td><td>يحتاج تدريب</td><td>معقد</td></tr>
+        <tr><td>الهدف</td><td>التعليم السريع</td><td>إدارة المقررات</td><td>إدارة المنظومة الشاملة</td></tr>
+    </table>
+
+    <h3>التحديات</h3>
+    <p>الحاجة لإنترنت سريع، ضعف المهارات الرقمية، وغياب التواصل الوجه لوجه.</p>
+
+    <h2>الخاتمة</h2>
+    <p>أصبحت منصات التعلم الإلكتروني ركناً أساسياً في التعليم المعاصر وحولت الفصل التقليدي لمساحة افتراضية مرنة تشجع على الابتكار.</p>
+
+    <h2>المراجع</h2>
+    <ul>
+        <li>د. أسامة مصطفى (2022). تطبيقات الويب ونظم إدارة التعلم الإلكتروني.</li>
+        <li>د. محمد عبد الحميد (2021). التعليم الافتراضي والمنصات الرقمية.</li>
+        <li><a href="https://support.google.com/edu/classroom">Google Classroom Support</a></li>
+        <li><a href="https://moodle.org/">Moodle Documentation</a></li>
+        <li>محاضرات د. مها زغلول - تطبيقات الإنترنت</li>
+    </ul>
+
+</div>
+
+<script>
+    function sayHello() {
+        document.getElementById("welcomeMsg").innerHTML = "أهلاً بيك في موقع منصات التعلم الإلكتروني 📚 نورت الصفحة يا نجاة!";
+        alert("أهلاً بيك في موقعي! نورت الصفحة ❤️");
+    }
+    let colors = ["#fff0f5", "#e0f7fa", "#fff9c4", "#f3e5f5", "#ffe0b2"];
+    let i = 0;
+    function changeColor() {
+        document.body.style.background = colors[i];
+        i = (i + 1) % colors.length;
+    }
+    function showHide() {
+        let sec = document.getElementById("imageSection");
+        if (sec.style.display == "none") {
+            sec.style.display = "block";
+        } else {
+            sec.style.display = "none";
+        }
+    }
+</script>
+
+</body>
+  </html>
